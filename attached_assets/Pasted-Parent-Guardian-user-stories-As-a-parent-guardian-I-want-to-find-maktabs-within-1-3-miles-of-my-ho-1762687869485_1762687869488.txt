@@ -1,0 +1,539 @@
+Parent/Guardian user stories
+As a parent/guardian, I want to find maktabs within 1–3 miles of my home or work so that out-of-hours travel is manageable.
+
+
+As a parent/guardian, I want to filter by distance and estimated travel time (walking/bus/car) so that pickups fit our routine.
+
+
+As a parent/guardian, I want to see maktabs on an interactive map with directions so that I can plan the route easily.
+
+
+As a parent/guardian, I want to filter by operating days (weekends/weekday evenings/both) so that sessions fit around school hours.
+
+
+As a parent/guardian, I want to filter by gender intake (boys/girls/mixed) so that I can match family preferences.
+
+
+As a parent/guardian, I want to filter by age range (e.g., 6–10 years) so that my child is with peers.
+
+
+As a parent/guardian, I want to filter by programmes offered (Qur’an Nazirah, Hifz, Tajwīd, Arabic, Urdu) so that I can pick a suitable pathway.
+
+
+As a parent/guardian, I want to find maktabs that offer both beginner and advanced classes at the same venue so that siblings can attend together.
+
+
+As a parent/guardian, I want to search by maktab/venue name directly so that I can locate a specific provider.
+
+
+As a parent/guardian, I want to see newly listed or trending maktabs nearby so that I can discover fresh options.
+
+As parent, a i want to see a list teachers or imams or muslim public figures who are associated with the maktabs.
+As a parent, I want to know what additional lessons or activities do these maktabs have, for example, robotics club, programming classes, arts and crafts activities, islamic songs/nasheed activities, etc.
+
+
+Safeguarding & trust (community context)
+
+As a parent/guardian, I want to see if a maktab has a written safeguarding policy so that I can assess basic safety measures.
+
+
+As a parent/guardian, I want to see confirmation that all staff/regular volunteers have current DBS checks so that I can trust supervision.
+
+
+As a parent/guardian, I want to see whether safeguarding training is up to date so that I know adults are prepared to act correctly.
+
+
+As a parent/guardian, I want to know if any complaints/safeguarding flags exist on record so that I can make an informed choice.
+
+
+As a parent/guardian, I want a “Verified Safe” badge for providers who pass platform checks so that trustworthy options stand out.
+
+
+As a parent/guardian, I want to know if the maktab is registered with any local bodies (if applicable) so that I understand its oversight.
+
+
+As a parent/guardian, I want to read any available external reports or community audit outcomes (if applicable) so that I can review independent views.
+
+
+As a parent/guardian, I want to see the maktab’s data protection approach (GDPR) so that I know how our data is handled.
+
+
+As a parent/guardian, I want to know if CCTV is present and how it’s communicated to parents so that I understand on-site monitoring.
+
+
+As a parent/guardian, I want to see a zero-tolerance policy on physical punishment so that child welfare is clear.
+
+
+As a parent/guardian, I want to report safeguarding concerns anonymously so that I can protect my child without fear.
+
+
+Learning quality & progress (non-formal setting)
+
+As a parent/guardian, I want to see which subjects and learning approach are used so that I know how my child will be taught.
+
+
+As a parent/guardian, I want an estimate of typical time to complete Qur’an Nazirah so that I can set expectations.
+
+
+As a parent/guardian, I want to know if progress tracking exists (e.g., app/portal/record cards) so that I can follow my child’s learning.
+
+
+As a parent/guardian, I want to see typical learner-to-teacher ratios so that I can gauge individual attention.
+
+
+As a parent/guardian, I want to see teacher/ustādh qualifications (Hāfiz/‘Ālim/ijazah/teaching credentials) so that I can assess credibility.
+
+
+As a parent/guardian, I want to know whether the maktab blends traditional and modern methods so that it suits my child’s style.
+
+
+As a parent/guardian, I want to see Hifz progression/completion rates (if offered) so that I can understand outcomes.
+
+
+As a parent/guardian, I want to read parent feedback on teaching quality so that I can learn from lived experiences.
+
+
+As a parent/guardian, I want clarity on one-to-one versus group-only teaching so that support matches my child’s needs.
+
+
+Accessibility & convenience (venues like masjids/community halls)
+
+As a parent/guardian, I want to know whether the venue is wheelchair accessible so that access needs are met.
+
+
+As a parent/guardian, I want to know about parking/drop-off arrangements so that pickups are safe and quick.
+
+
+As a parent/guardian, I want to see nearby public transport so that my child can attend reliably.
+
+
+As a parent/guardian, I want to view session times (before school/after school/weekends) so that they fit our schedule.
+
+
+As a parent/guardian, I want to know whether the maktab runs only in term time or year-round so that we can plan holidays.
+
+
+As a parent/guardian, I want clarity on absence/makeup flexibility so that missed sessions can be recovered.
+
+
+As a parent/guardian, I want to know if remote/online participation is possible so that we have backup options.
+
+
+As a parent/guardian, I want details of wudu and toilet facilities so that my child is comfortable on site.
+
+
+As a parent/guardian, I want to know if siblings can be grouped together so that logistics are simpler.
+
+
+As a parent/guardian, I want to know whether snacks/refreshments are provided so that I can plan accordingly.
+
+
+Costs & transparency (community-run)
+
+As a parent/guardian, I want to see all fees upfront (enrolment/monthly/books/other) so that I can budget accurately.
+
+
+As a parent/guardian, I want to know if sibling discounts exist so that family costs are reduced.
+
+
+As a parent/guardian, I want to see if fee relief/hardship support is available so that finances don’t block access.
+
+
+As a parent/guardian, I want a clear refund/cancellation policy so that I understand commitments.
+
+
+As a parent/guardian, I want to know accepted payment methods so that paying is easy.
+
+
+As a parent/guardian, I want confidence that there are no hidden costs so that trust is maintained.
+
+
+As a parent/guardian, I want to compare value for money across maktabs so that I can choose wisely.
+
+
+As a parent/guardian, I want to know if the organiser is a registered charity and transparent with finances so that I can assess accountability.
+
+
+Community & culture
+
+As a parent/guardian, I want to see that the maktab welcomes diverse backgrounds so that my child feels included.
+As a parent, I want to know what languages are spoken in the maktab.
+As a parent, I want to know the language of instruction of the maktab.
+As a parent, I want to know what madhab (school of thought) the maktab follows.
+As a parent, I want to know what denomination of islam they belong to, for example, sunni, shia, deobandi, salafi, barelwi, none, etc.
+
+
+As a parent/guardian, I want clarity on anti-bullying measures so that the environment is safe.
+
+
+As a parent/guardian, I want to see extra-curricular/community activities (competitions, Eid events) so that my child can engage socially.
+
+
+As a parent/guardian, I want to understand behaviour management so that expectations are clear.
+
+
+As a parent/guardian, I want to know if my child will have opportunities to make friends so that social development is supported.
+
+
+As a parent/guardian, I want to know how approachable staff/volunteers are so that communication is easy.
+
+
+As a parent/guardian, I want to see if SEND support is available so that additional needs are met.
+
+
+As a parent/guardian, I want confidence that allergies/medical conditions are handled seriously so that my child is safe.
+
+
+Communication & support
+
+As a parent/guardian, I want regular updates on progress (weekly/monthly) so that I can support learning at home.
+
+
+As a parent/guardian, I want a parent portal or simple tracker (attendance/homework) so that I can monitor engagement.
+
+
+As a parent/guardian, I want timely responses to queries so that issues don’t linger.
+
+
+As a parent/guardian, I want parent-teacher/ustādh meetings so that feedback is two-way.
+
+
+As a parent/guardian, I want WhatsApp/email updates so that I stay informed.
+
+
+As a parent/guardian, I want a clear complaints process so that issues are handled fairly.
+
+
+As a parent/guardian, I want to see how responsive the maktab is to feedback so that I can judge its openness.
+
+
+As a parent/guardian, I want translation options if English isn’t my first language so that nothing is missed.
+
+
+Reviews & social proof
+
+As a parent/guardian, I want to read honest reviews from other families so that I can gauge the real experience.
+
+
+As a parent/guardian, I want reviews to be verified (enrolled families) so that fake posts are filtered out.
+
+
+As a parent/guardian, I want to filter reviews by rating so that I can scan sentiment quickly.
+
+
+As a parent/guardian, I want to see recent reviews so that information is current.
+
+
+As a parent/guardian, I want to read reviews from families at the same age/level so that the feedback is relevant.
+
+
+As a parent/guardian, I want to see how organisers respond to negative reviews so that I can assess professionalism.
+
+
+As a parent/guardian, I want to see overall satisfaction and “would recommend” percentages so that I can compare providers.
+
+
+As a parent/guardian, I want the option to post anonymously so that I can speak freely without backlash.
+
+
+Comparison & decisions
+
+As a parent/guardian, I want to compare 2–3 maktabs side-by-side so that trade-offs are clear.
+
+
+As a parent/guardian, I want a concise pros/cons summary per maktab so that decisions are quicker.
+
+
+As a parent/guardian, I want to save favourites so that I can revisit shortlists.
+
+
+As a parent/guardian, I want alerts when new maktabs appear in my area so that I stay updated.
+
+
+As a parent/guardian, I want alerts when a favourite maktab gets new reviews so that I know about changes.
+
+
+As a parent/guardian, I want “best for” badges (e.g., Best for Hifz, Best for Accessibility) so that strengths are obvious.
+
+
+Enrolment support
+
+As a parent/guardian, I want to see whether admissions are open or a waitlist is in place so that I can time applications.
+
+
+As a parent/guardian, I want to enquire/apply through the platform so that I don’t chase multiple contacts.
+
+
+As a parent/guardian, I want to book a visit/trial session so that my child can try before committing.
+
+
+As a parent/guardian, I want a document checklist (e.g., birth certificate/proof of address) so that I submit correctly.
+
+
+As a parent/guardian, I want confirmation that my enquiry reached the organiser so that I know next steps.
+
+
+Maktab organiser/staff user stories
+Profile management
+
+As an organiser, I want to claim and verify our maktab profile so that information is accurate.
+
+
+As an organiser, I want to update venue/contact details (masjid, Islamic centre, community hall) so that parents can reach us.
+
+
+As an organiser, I want to add curriculum/programme info so that families understand our offering.
+
+
+As an organiser, I want to upload photos/videos of our space and teaching so that parents can see the environment.
+
+
+As an organiser, I want to highlight staff/volunteer qualifications so that our credibility is clear.
+
+
+As an organiser, I want to promote special programmes (Hifz, Tajwīd, Arabic) so that interested families can find us.
+
+
+As an organiser, I want to update term dates/holidays/session times so that schedules stay current.
+
+
+As an organiser, I want to display our safeguarding policy publicly so that trust is built.
+
+
+Safeguarding & compliance (community context)
+
+As an organiser, I want to upload our safeguarding policy to earn a “Verified Safe” badge so that families feel confident.
+
+
+As an organiser, I want to confirm DBS procedures for staff/regular volunteers so that screening is transparent.
+
+
+As an organiser, I want to show our safeguarding training schedule so that parents see ongoing commitment.
+
+
+As an organiser, I want to display our child-protection complaints process so that families know how to raise concerns.
+
+
+As an organiser, I want to provide evidence of any relevant registrations/approvals (e.g., local authority/venue rules) so that oversight is clear.
+
+
+Reviews & reputation
+
+As an organiser, I want to see all reviews in one place so that I can understand feedback.
+
+
+As an organiser, I want to respond publicly to reviews so that I can correct inaccuracies and thank supporters.
+
+
+As an organiser, I want to flag defamatory/false reviews so that harmful content is handled.
+
+
+As an organiser, I want to analyse why we received low ratings so that we can improve.
+
+
+As an organiser, I want to track review trends over time so that we can spot patterns.
+
+
+Admissions & enquiries
+
+As an organiser, I want to receive parent enquiries via the platform so that communication is centralised.
+
+
+As an organiser, I want to manage applications and track statuses so that families stay informed.
+
+
+As an organiser, I want auto-responses to FAQs (fees, timings, location) so that common questions are answered quickly.
+
+
+As an organiser, I want to schedule open days/trials so that families can visit.
+
+
+As an organiser, I want analytics on profile views so that I can measure interest.
+
+
+As an organiser, I want to see which filters/searches led parents to us so that I can tailor messaging.
+
+
+Analytics & insights
+
+As an organiser, I want to track profile views/enquiries over time so that I can plan capacity.
+
+
+As an organiser, I want to see our average rating/review count so that performance is visible.
+
+
+As an organiser, I want to compare our rating to local peers (anonymised) so that I can benchmark.
+
+
+As an organiser, I want insights on what parents value most (safeguarding, fees, location) so that I can prioritise.
+
+
+Premium options
+
+As an organiser, I want a featured listing so that we stand out in busy areas.
+
+
+As an organiser, I want to upload a virtual tour so that parents can explore remotely.
+
+
+As an organiser, I want to promote specific programmes (e.g., “Hifz intake now open”) so that we fill places.
+
+
+As an organiser, I want access (consent-based) to parent contact data for targeted updates so that outreach is effective.
+
+
+As an organiser, I want review-sentiment analytics so that I can act on themes.
+
+
+Compliance & reporting
+
+As an organiser, I want alerts if safeguarding concerns are raised about us so that I can respond quickly.
+
+
+As an organiser, I want clarity on the platform’s legal/reporting duties so that I understand escalation.
+
+
+As an organiser, I want guidelines on when reviews can be challenged/removed so that moderation is fair.
+
+
+As an organiser, I want to be notified of complaints filed via the platform so that we can address them.
+
+
+Platform admin/moderator user stories
+Content moderation
+
+As a moderator, I want to approve/decline reviews before publication so that community standards are upheld.
+
+
+As a moderator, I want to remove posts that breach guidelines so that the space remains safe.
+
+
+As a moderator, I want to detect spam/fake reviews so that trust is protected.
+
+
+As a moderator, I want to verify that reviewers are genuine attendees/parents so that reviews are authentic.
+
+
+Safeguarding oversight
+
+As a moderator, I want alerts when posts mention abuse/safeguarding issues so that we can escalate appropriately.
+
+
+As a moderator, I want a clear escalation flow to relevant authorities (e.g., LADO/police/local bodies) so that serious concerns are handled lawfully.
+
+
+As a moderator, I want to track providers with open safeguarding investigations so that risks are monitored.
+
+
+As a moderator, I want to verify DBS/safeguarding claims so that badges remain credible.
+
+
+Data management
+
+As an admin, I want a central registry of UK maktabs/venues so that listings are comprehensive.
+
+
+As an admin, I want to sync with public datasets where applicable (e.g., charity registers/venue info) so that records stay fresh.
+
+
+As an admin, I want to validate addresses/contacts so that families can reach organisers.
+
+
+As an admin, I want to prevent duplicate listings so that search remains clean.
+
+
+As an admin, I want to handle data deletion/access requests (GDPR) so that rights are respected.
+
+
+Dispute resolution
+
+As an admin, I want a mediation workflow for organiser-parent disputes so that issues can be resolved fairly.
+
+
+As an admin, I want a process for defamation claims so that legal risks are managed.
+
+
+As an admin, I want to escalate serious complaints to authorities when required so that safeguarding comes first.
+
+
+Business/stakeholder user stories
+Platform health
+
+As a stakeholder, I want to track parent and organiser growth so that I can gauge reach.
+
+
+As a stakeholder, I want to measure engagement (reviews written, profiles claimed) so that I can assess impact.
+
+
+As a stakeholder, I want to identify areas with few listings so that outreach can focus there.
+
+
+As a stakeholder, I want to understand retention and churn so that we can improve value.
+
+
+Monetisation
+
+As a stakeholder, I want to track premium feature uptake so that sustainability is visible.
+
+
+As a stakeholder, I want to measure enquiry-to-enrolment conversion so that lead generation is clear.
+
+
+As a stakeholder, I want to evaluate advertising ROI so that spend is justified.
+
+
+Regulatory compliance
+
+As a stakeholder, I want assurance that we meet legal obligations (GDPR, defamation, safeguarding escalation) so that risk is controlled.
+
+
+As a stakeholder, I want clear public policies so that expectations are transparent.
+
+
+As a stakeholder, I want regular audits of safeguarding processes so that standards remain high.
+
+
+MVP — Top 15 (maktab-focused)
+Search maktabs by postcode/distance.
+
+
+Filter by safeguarding status (DBS, written policy, “Verified Safe” badge).
+
+
+View verified parent reviews with ratings.
+
+
+See organiser contact details, fees, and session times (before/after school, weekends).
+
+
+Interactive map with directions.
+
+
+Compare maktabs side-by-side.
+
+
+Save favourites and receive alerts (new listings/new reviews).
+
+
+Organisers can claim profiles and reply to reviews.
+
+
+Moderated review system (no spam/abuse).
+
+
+Safeguarding concerns triaged and escalated appropriately.
+
+
+GDPR-compliant data handling.
+
+
+Mobile/PWA access for parents on the go.
+
+
+Parent enquiry/application flow via the platform.
+
+
+Verified reviews only (from enrolled families/attendees).
+
+
+Organiser analytics dashboard (views, enquiries, ratings).
